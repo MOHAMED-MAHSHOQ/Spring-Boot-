@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- bean definitions here -->
+    <bean id="st1" class="org.mahshoqsweb.Student" >
+<!--        <property name="age" value="30"/>-->
+<!--        <property name="rollno" value="83"/>-->
+        <property name="writer" ref="sk1"/>
+    </bean>
+    <bean id="st2" class="org.mahshoqsweb.Student" >
+    </bean>
+    <bean id="p1" class="org.mahshoqsweb.Pen">
+    </bean>
+    <bean id="pc1" class="org.mahshoqsweb.Pencil">
+    </bean>
+    <bean id="sk1" class="org.mahshoqsweb.Sketch">
+    </bean>
+
+
+
+
+<!--    <bean id="tc1" class="org.mahshoqsweb.Teacher" >-->
+<!--    </bean>-->
+
+
+</beans>

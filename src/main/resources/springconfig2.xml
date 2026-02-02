@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- bean definitions here -->
+    <bean id="car1" class="org.trialwork.Car">
+        <property name="engine" ref="pet"/>
+
+    </bean>
+    <bean id="elect" class="org.trialwork.ElectricEngine"> </bean>
+    <bean id="pet" class="org.trialwork.PetrolEngine"> </bean>
+
+
+</beans>
